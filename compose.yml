@@ -10,7 +10,6 @@ services:
       RAM_SIZE: "8G"
       CPU_CORES: "2"
       DISK_SIZE: "64G"
-      DISK_SIZE2: "16G"
     devices:
       - /dev/kvm
       - /dev/net/tun
