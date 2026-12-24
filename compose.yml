@@ -5,11 +5,12 @@ services:
     environment:
       VERSION: "https://archive.org/download/chines-11-tn/Chines_11_TN.iso"
       USERNAME: "Qin"
-      PASSWORD: "12345678"
+      PASSWORD: "12345678901234567890"
       AUDIO: "Y"
-      RAM_SIZE: "4G"
+      RAM_SIZE: "8G"
       CPU_CORES: "2"
       DISK_SIZE: "64G"
+      DISK_SIZE2: "16G"
     devices:
       - /dev/kvm
       - /dev/net/tun
@@ -21,5 +22,6 @@ services:
       - "3389:3389/udp"
     volumes:
       - /tmp:/storage
+      - ./plusfile:/shared
     restart: always
     stop_grace_period: 2m
